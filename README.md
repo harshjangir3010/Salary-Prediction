@@ -46,8 +46,7 @@ $$\\text{Salary} = \\beta\_0 + (\\beta\_1 \\times \\text{Years of Experience})$$
 
 &#x20;  ```bash
 
-&#x20;  git clone https://github.com
-
+&#x20;  git clone https://github.com/harshjangir3010/Salary-Prediction.git
 &#x20;  ```
 
 2\. Install the required dependencies:
